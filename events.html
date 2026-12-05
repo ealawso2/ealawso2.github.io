@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover community gatherings at Steep & Brew, including pollinator garden workshops, tea tastings, garden craft nights, and a community book club.">
+    <title>Steep &amp; Brew :: Events</title>
+    <link rel="stylesheet" href="s&amp;b.css">
+</head>
+<body>
+    <header class="site-header">
+        <a href="homepage.html" aria-label="Steep & Brew home">
+            <img src="Steep&amp;Brew/logo1.png" alt="Steep &amp; Brew" class="logo">
+        </a>
+    </header>
+
+    <div class="businessinfo">
+        <span>123 Example Street, Sacramento, CA</span>
+        <span>(916) 555-1234</span>
+        <span>Store Hours: Mon–Sun 8 AM–6 PM</span>
+    </div>
+
+    <nav aria-label="Main navigation">
+        <a href="homepage.html">home</a>
+        <a href="menu.html">menu</a>
+        <a href="events.html" aria-current="page">events</a>
+        <a href="about%20us.html">about us</a>
+        <a href="merch.html">merch</a>
+        <a href="gallery.html">gallery</a>
+    </nav>
+
+    <main id="eventcontent" class="page-content">
+        <h1>Events at Steep &amp; Brew</h1>
+        <p>From garden gatherings to cozy community events, there's always something brewing. Join us for an upcoming event or bring your own gathering to life!</p>
+
+        <section class="event-types" aria-labelledby="event-types-heading">
+            <h2 id="event-types-heading">Gather With Us</h2>
+            <div class="event-type-grid">
+                <article>
+                    <h3>Pollinator Garden Workshop</h3>
+                    <p>Learn about local pollinators and ways to make your own garden more welcoming.</p>
+                </article>
+                <article>
+                    <h3>Tea Tasting</h3>
+                    <p>Explore new flavors, learn about different teas, and share a relaxing cup.</p>
+                </article>
+                <article>
+                    <h3>Garden Craft Night</h3>
+                    <p>Enjoy a creative evening with garden-inspired projects and good company.</p>
+                </article>
+                <article>
+                    <h3>Garden Book Club</h3>
+                    <p>Settle into a cozy community reading gathering with complimentary tea and cookies.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="upcoming-events" aria-labelledby="upcoming-heading">
+            <h2 id="upcoming-heading">January 2027 Events</h2>
+            <p>Start the new year with a little creativity, community, and time in the garden. Here's what's coming up!</p>
+            <div class="schedule-grid">
+                <article class="schedule-card">
+                    <p class="event-date">Saturday, January 9</p>
+                    <h3>Pollinator Garden Workshop</h3>
+                    <p class="event-time">10:00 AM–11:30 AM</p>
+                    <p>Discover Sacramento-area pollinators and learn how to create a garden that welcomes bees, butterflies, and other helpful visitors.</p>
+                </article>
+                <article class="schedule-card">
+                    <p class="event-date">Saturday, January 16</p>
+                    <h3>Tea Tasting</h3>
+                    <p class="event-time">2:00 PM–3:30 PM</p>
+                    <p>Sample a selection of fragrant teas, learn a little about each blend, and find a new favorite to enjoy at home.</p>
+                </article>
+                <article class="schedule-card">
+                    <p class="event-date">Saturday, January 23</p>
+                    <h3>Garden Craft Night</h3>
+                    <p class="event-time">5:30 PM–7:00 PM</p>
+                    <p>Unwind with a relaxed evening of nature-inspired crafts, creative projects, and café treats.</p>
+                </article>
+                <article class="schedule-card">
+                    <p class="event-date">Saturday, January 30</p>
+                    <h3>Garden Book Club</h3>
+                    <p class="event-time">10:00 AM–11:00 AM</p>
+                    <p>Bring along your current read or join the group discussion. Complimentary tea and cookies are included.</p>
+                </article>
+            </div>
+            <p class="event-note">These are sample events and dates created for the Steep &amp; Brew website project.</p>
+        </section>
+
+        <div id="eventforms">
+            <section id="host">
+                <h2>Host With Us</h2>
+                <p>Interested in hosting an event in our pollinator garden? Tell us a little about your gathering and we'll get in touch!</p>
+
+                <form class="demo-form">
+                    <label for="hostname">Name:</label>
+                    <input type="text" id="hostname" name="hostname" autocomplete="name" required>
+
+                    <label for="hostemail">Email:</label>
+                    <input type="email" id="hostemail" name="hostemail" autocomplete="email" required>
+
+                    <label for="eventtype">Event Type:</label>
+                    <input type="text" id="eventtype" name="eventtype" required>
+
+                    <label for="hostdate">Preferred Date:</label>
+                    <input type="date" id="hostdate" name="hostdate">
+
+                    <label for="guestcount">Estimated Guests:</label>
+                    <input type="number" id="guestcount" name="guestcount" min="1">
+
+                    <label for="hostdetails">Tell us about your event:</label>
+                    <textarea id="hostdetails" name="hostdetails" rows="5"></textarea>
+
+                    <button type="submit">Submit Event Request</button>
+                    <p class="form-status" role="status" aria-live="polite"></p>
+                </form>
+            </section>
+
+            <section id="rsvp">
+                <h2>RSVP Here</h2>
+                <p>Interested in joining one of our gatherings? Use this sample form to select an event and reserve a spot.</p>
+
+                <form class="demo-form">
+                    <label for="rsvpname">Name:</label>
+                    <input type="text" id="rsvpname" name="rsvpname" autocomplete="name" required>
+
+                    <label for="rsvpemail">Email:</label>
+                    <input type="email" id="rsvpemail" name="rsvpemail" autocomplete="email" required>
+
+                    <label for="rsvpevent">Event:</label>
+                    <select id="rsvpevent" name="rsvpevent" required>
+                        <option value="">-- Select an Event --</option>
+                        <option value="gardenworkshop">Pollinator Garden Workshop — Jan 9, 10:00 AM</option>
+                        <option value="teatasting">Tea Tasting — Jan 16, 2:00 PM</option>
+                        <option value="craftnight">Garden Craft Night — Jan 23, 5:30 PM</option>
+                        <option value="bookclub">Garden Book Club — Jan 30, 10:00 AM</option>
+                    </select>
+
+                    <label for="rsvpguests">Number of Guests:</label>
+                    <input type="number" id="rsvpguests" name="rsvpguests" min="1" max="10" required>
+
+                    <label for="rsvpnotes">Additional Notes:</label>
+                    <textarea id="rsvpnotes" name="rsvpnotes" rows="4"></textarea>
+
+                    <button type="submit">Reserve My Spot</button>
+                    <p class="form-status" role="status" aria-live="polite"></p>
+                </form>
+            </section>
+        </div>
+
+        <p class="demo-disclaimer">These forms are for demonstration purposes only. Submissions are not sent or stored.</p>
+    </main>
+
+    <footer>
+        <p class="footer-welcome">Come visit soon!</p>
+        <p>123 Example Street, Sacramento, CA <span aria-hidden="true">|</span> (916) 555-1234</p>
+        <p>Store Hours: Mon–Sun 8 AM–6 PM</p>
+        <p><a href="mailto:emmalawson@example.com">emmalawson@example.com</a></p>
+        <p>Copyright &copy; 2027 Steep &amp; Brew</p>
+    </footer>
+
+    <script src="calendar.js" defer></script>
+</body>
+</html>

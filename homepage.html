@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Visit Steep & Brew, a cozy coffee and tea house featuring seasonal drinks, community events, and a welcoming pollinator garden in Sacramento.">
+    <title>Steep &amp; Brew :: Home</title>
+    <link rel="stylesheet" href="s&amp;b.css">
+</head>
+<body>
+    <header class="site-header">
+        <a href="homepage.html" aria-label="Steep & Brew home">
+            <img src="Steep&amp;Brew/logo1.png" alt="Steep &amp; Brew" class="logo">
+        </a>
+    </header>
+
+    <div class="businessinfo">
+        <span>123 Example Street, Sacramento, CA</span>
+        <span>(916) 555-1234</span>
+        <span>Store Hours: Mon–Sun 8 AM–6 PM</span>
+    </div>
+
+    <nav aria-label="Main navigation">
+        <a href="homepage.html" aria-current="page">home</a>
+        <a href="menu.html">menu</a>
+        <a href="events.html">events</a>
+        <a href="about%20us.html">about us</a>
+        <a href="merch.html">merch</a>
+        <a href="gallery.html">gallery</a>
+    </nav>
+
+    <div id="homehero" role="img" aria-label="A lush pollinator garden at Steep & Brew"></div>
+
+    <main>
+        <h1 class="visually-hidden">A Little Something Brewing</h1>
+
+        <div id="homecontent">
+            <section id="seasonal">
+                <h2>Seasonal Offerings</h2>
+                <img src="Steep&amp;Brew/seasonal offerings.png"
+                     alt="Orchard Chai Tea, Gingerbread Guy cookie, and Campfire Mocha"
+                     class="seasonal-image">
+
+                <p><strong>Campfire Mocha:</strong> Made with a dark chocolate square, espresso, and steamed milk, then topped with whipped cream and a toasted marshmallow.</p>
+                <p><strong>Orchard Chai Tea:</strong> Fragrant chai infused with apple, clove, cardamom, and cinnamon, finished with a sprinkle of cinnamon and an apple slice.</p>
+                <p><strong>Gingerbread Guy:</strong> Our take on the classic holiday treat — he's just a lil' gingerguy!</p>
+                <p class="section-link"><a href="menu.html">Explore our full menu</a></p>
+            </section>
+
+            <section id="events">
+                <h2>Event Calendar</h2>
+                <p>Check out our upcoming events! Event dates will appear here once scheduled.</p>
+
+                <div id="calendar">
+                    <div class="calendar-header">
+                        <button id="prevMonth" type="button" aria-label="Previous month">&lt;</button>
+                        <h3 id="monthYear" aria-live="polite"></h3>
+                        <button id="nextMonth" type="button" aria-label="Next month">&gt;</button>
+                    </div>
+
+                    <div class="calendar-grid" id="calendarDays" aria-label="Calendar">
+                        <div class="day-name">Sun</div>
+                        <div class="day-name">Mon</div>
+                        <div class="day-name">Tue</div>
+                        <div class="day-name">Wed</div>
+                        <div class="day-name">Thu</div>
+                        <div class="day-name">Fri</div>
+                        <div class="day-name">Sat</div>
+                    </div>
+
+                    <div id="eventDetails" aria-live="polite">
+                        <p>Select a date to check for scheduled events.</p>
+                    </div>
+                </div>
+                <p class="section-link"><a href="events.html">Explore events and RSVP</a></p>
+            </section>
+        </div>
+
+        <section id="more-to-love">
+            <h2>More Than Coffee &amp; Tea</h2>
+            <p>There's always a little something extra happening at Steep &amp; Brew! Spend some time in our pollinator garden, settle into a cozy reading nook, join a community gathering, or take home a little piece of the café. We're so excited to share our space with you!</p>
+            <p class="section-link"><a href="about%20us.html">Get to know us</a> <span aria-hidden="true">·</span> <a href="gallery.html">Take a look around</a></p>
+        </section>
+    </main>
+
+    <footer>
+        <p class="footer-welcome">Come visit soon!</p>
+        <p>123 Example Street, Sacramento, CA <span aria-hidden="true">|</span> (916) 555-1234</p>
+        <p>Store Hours: Mon–Sun 8 AM–6 PM</p>
+        <p><a href="mailto:emmalawson@example.com">emmalawson@example.com</a></p>
+        <p>Copyright &copy; 2026 Steep &amp; Brew</p>
+    </footer>
+
+    <script src="calendar.js" defer></script>
+</body>
+</html>
